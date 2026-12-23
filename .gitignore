@@ -1,0 +1,8 @@
+# Local configuration and run state
+claims.toml
+state.json
+*.json.tmp
+
+# Python bytecode
+__pycache__/
+*.py[cod]

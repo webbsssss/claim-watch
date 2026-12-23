@@ -1,0 +1,12 @@
+# Copy this file to claims.toml, then replace the examples.
+# Optional: accounts that act as bots but GitHub identifies as normal users.
+bots = ["churchcrm-hazel"]
+
+[[claims]]
+repo = "octo-org/project"
+number = 123
+note = "SWoC: documentation fixes"
+
+[[claims]]
+repo = "another-org/library"
+number = 45
